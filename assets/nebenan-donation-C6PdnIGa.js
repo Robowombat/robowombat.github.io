@@ -816,14 +816,14 @@ var e=`<div data-collapse="medium" data-animation="default" data-duration="400" 
   <img src="https://cdn.prod.website-files.com/6807ccc4019dbd22e881b10c/682a081c92753bf252802794_Nebenan_Supporter_Desktop%402x.png" loading="lazy" sizes="100vw" srcset="https://cdn.prod.website-files.com/6807ccc4019dbd22e881b10c/682a081c92753bf252802794_Nebenan_Supporter_Desktop%402x-p-500.png 500w, https://cdn.prod.website-files.com/6807ccc4019dbd22e881b10c/682a081c92753bf252802794_Nebenan_Supporter_Desktop%402x-p-800.png 800w, https://cdn.prod.website-files.com/6807ccc4019dbd22e881b10c/682a081c92753bf252802794_Nebenan_Supporter_Desktop%402x-p-1080.png 1080w, https://cdn.prod.website-files.com/6807ccc4019dbd22e881b10c/682a081c92753bf252802794_Nebenan_Supporter_Desktop%402x-p-1600.png 1600w, https://cdn.prod.website-files.com/6807ccc4019dbd22e881b10c/682a081c92753bf252802794_Nebenan_Supporter_Desktop%402x-p-2000.png 2000w, https://cdn.prod.website-files.com/6807ccc4019dbd22e881b10c/682a081c92753bf252802794_Nebenan_Supporter_Desktop%402x-p-2600.png 2600w, https://cdn.prod.website-files.com/6807ccc4019dbd22e881b10c/682a081c92753bf252802794_Nebenan_Supporter_Desktop%402x-p-3200.png 3200w, https://cdn.prod.website-files.com/6807ccc4019dbd22e881b10c/682a081c92753bf252802794_Nebenan_Supporter_Desktop%402x.png 3748w" alt=""/>
   <div class="centered-container project_stepper w-container">
     <div class="div-block-112">
-      <a href="/nebenan---marketplace" class="previous_project w-inline-block">
+      <a href="/n26" class="previous_project w-inline-block">
         <div id="w-node-_270d5371-48e8-0530-f8b1-d605ee3deca2-e881b105" class="next_project previous-project">
           <img src="https://cdn.prod.website-files.com/6807ccc4019dbd22e881b10c/682f415779272555d31407fa_d2bf6cfb76318a5dd10b792b7895892f_Icon_Arrow_left.png" loading="lazy" alt="" class="image-78"/>
           <div class="div-block-110 right">
             <p class="highlight_title right">Previous
               <br/>
             </p>
-            <h2 class="highlight-subtitle right">nebenan.de: Monetization
+            <h2 class="highlight-subtitle right">N26 Mastercard &amp; Carrier
             </h2>
           </div>
         </div>

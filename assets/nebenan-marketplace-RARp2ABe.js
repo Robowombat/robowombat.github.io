@@ -463,13 +463,13 @@ var e=`<div data-collapse="medium" data-animation="default" data-duration="400" 
         </div>
       </div>
     </a>
-    <a href="/nebenan---donation" class="next_project w-inline-block">
+    <a href="/sharethemeal-donation" class="next_project w-inline-block">
       <div class="next_project">
         <div class="div-block-110 left">
           <p class="highlight_title left">Next
             <br/>
           </p>
-          <h2 class="highlight-subtitle left">nebenan.de: Donation revenue
+          <h2 class="highlight-subtitle left">ShareTheMeal - UX/UI
           </h2>
         </div>
         <img src="https://cdn.prod.website-files.com/6807ccc4019dbd22e881b10c/682f3fbc6e9d967771c18c7a_84a4184e1633f82f4266c1db91ac2694_Icon_Arrow_Right.png" loading="lazy" alt="" class="image-78"/>
