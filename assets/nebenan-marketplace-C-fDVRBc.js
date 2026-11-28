@@ -77,23 +77,23 @@ var e=`<div data-collapse="medium" data-animation="default" data-duration="400" 
 <div class="centered-container w-container">
       <div class="cs-showcase-stack">
         <div class="cs-showcase cs-showcase--stacked" data-cs-video-tabs>
-          <h3 class="cs-showcase__heading"><span class="cs-showcase__num" aria-hidden="true">1</span>Marketplace PDP</h3>
+          <h3 class="cs-showcase__heading"><span class="cs-showcase__num" aria-hidden="true">1</span>Fixing the page most people land on</h3>
           <div class="cs-showcase__section-intro text-wrapper">
-            <p class="subpage-title-highlight">Fixing the page most people land on</p>
+            <p class="subpage-title-highlight">Marketplace Product detail page</p>
             <p class="subpage-paragraph-left">Marketplace posts make up over <strong>70%</strong> of activity on the nebenan platform. The Product Detail Page (PDP) is one of the most visited surfaces on nebenan: largely driven by notifications. It’s a major engagement driver, but it desperately needed our attention: high bounce, weak continuation into the feed, and a broken share link in the user flow.</p>
           </div>
           <div class="cs-showcase__problems cs-showcase__problems--section">
             <p class="cs-showcase__problems-lead">I was handed three identified problems:</p>
             <div class="cs-problem-cards" role="list">
-              <article class="cs-problem-card outline_box red" role="listitem">
+              <article class="cs-problem-card" role="listitem">
                 <span class="cs-problem-card__num" aria-hidden="true">1</span>
                 <p class="cs-problem-card__body">Bounce rate was above&nbsp;<strong>50%</strong>.</p>
               </article>
-              <article class="cs-problem-card outline_box red" role="listitem">
+              <article class="cs-problem-card" role="listitem">
                 <span class="cs-problem-card__num" aria-hidden="true">2</span>
                 <p class="cs-problem-card__body">Only&nbsp;<strong>~10%</strong> continued shopping into the main feed.</p>
               </article>
-              <article class="cs-problem-card outline_box red" role="listitem">
+              <article class="cs-problem-card" role="listitem">
                 <span class="cs-problem-card__num" aria-hidden="true">3</span>
                 <p class="cs-problem-card__body">A share link or out-of-hood listing could hit a dead-end, or even a&nbsp;<strong>404</strong>.</p>
               </article>
@@ -105,7 +105,7 @@ var e=`<div data-collapse="medium" data-animation="default" data-duration="400" 
             <p class="subpage-paragraph-left"><strong>My learning:</strong> after my initial belief that optimizing cross-selling would keep users in a continuous flow, I had to see that the real pain point was somewhere else. Big cities can offer a rich Marketplace experience on nebenan, but most of Germany (lower-activity neighborhoods) quickly reaches the end of Marketplace offerings. There is nothing to cross-sell. What these neighbors really needed was wider reach: access to nearby neighborhoods for more Marketplace inventory.</p>
             <aside class="advocacy-callout advocacy-callout--selective" aria-labelledby="marketplace-judgement-title">
               <h2 id="marketplace-judgement-title" class="advocacy-callout__title type-label">My judgement in the process</h2>
-              <p class="advocacy-callout__lead"><strong>During exploration, I uncovered a surprising root cause that was beyond my initiative’s scope.</strong> It needed collaboration with other teams and stakeholders. I strongly believed this would bring the real impact my project KPIs were aiming for: wider reach for Marketplace users.</p>
+              <p class="advocacy-callout__lead">During exploration, I uncovered the root cause that was beyond my initiative’s scope (lack of content in low-activity hoods). It needed collaboration with other teams and stakeholders. I strongly believed this would bring the real impact my project KPIs were aiming for: wider reach for Marketplace users.</p>
               <p class="advocacy-callout__lead advocacy-callout__lead--follow"><strong>So I kept focus on what was realistic within my scope, improving simpler features first, and in the meantime continued collaborating with other teams to validate the concept and bring wider reach to users later (about a year later).</strong></p>
               <p class="advocacy-callout__lead advocacy-callout__lead--follow"><strong>I designed one hypothesis (A/B test) for each of these three core problems</strong>, plus a bunch of small UX improvements to test for cumulative impact. I also used the opportunity for an overall design refresh and to optimize the information architecture.</p>
             </aside>
@@ -253,7 +253,7 @@ var e=`<div data-collapse="medium" data-animation="default" data-duration="400" 
         </div>
 
         <div class="cs-showcase cs-showcase--stacked" data-cs-video-tabs>
-          <h3 class="cs-showcase__heading"><span class="cs-showcase__num" aria-hidden="true">2</span>Monetization: Listing Boost feature</h3>
+          <h3 class="cs-showcase__heading"><span class="cs-showcase__num" aria-hidden="true">2</span>Monetization: Boost feature</h3>
           <div class="cs-showcase__section-intro text-wrapper">
             <p class="subpage-paragraph-left">After shipping the PDP redesign, I gathered more evidence for why we should shift focus to the Feed. A growing amount of user feedback from different sources (market-fit survey, App Store, user surveys) showed the need for essential features like search. I wanted to implement Search above all else, but it got deprioritized multiple times.</p>
             <aside class="advocacy-callout" aria-label="Priority decision">
@@ -445,7 +445,7 @@ var e=`<div data-collapse="medium" data-animation="default" data-duration="400" 
           </li>
         </ul>
         <p class="subpage-title-highlight cs-learnings__fact-label">Interesting finding:</p>
-        <p class="subpage-paragraph-left">To my surprise, people bought Boost even for free Marketplace items, but the data didn’t show why. Qualitative interviews did: giving away free items often meant endless messaging and no-shows, lots of interest, fewer reliable pickups. Boost helped them get rid of stuff faster, with less hustle.</p>
+        <p class="subpage-paragraph-left">To my surprise, people used the Boost feature even for Marketplace items they wanted to give away for free. The data didn’t show why. But the qualitative interviews I ran gave the answer: giving away free items often meant endless messaging and no-shows, lots of interest, fewer reliable pickups. Boost helped them get rid of stuff faster, with less hustle.</p>
       </div>
     </div>
 

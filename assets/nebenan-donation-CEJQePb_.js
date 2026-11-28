@@ -85,9 +85,6 @@ var e=`<div data-collapse="medium" data-animation="default" data-duration="400" 
           <li>Overall CVR from Start Page to Purchase is less than 1%.</li>
           <li>Biggest drop: From Start Page to the second page (Amount-selecttion=Item list).</li>
         </ul>
-        <div class="challenge-section__figures">
-          <img src="/assets/case-studies/supporter-droprates.png" loading="lazy" width="805" height="435" alt="Drop-rate calculation table" class="image-80"/>
-        </div>
       </div>
     </div>
     <div class="section-body friction-section is-hidden">
@@ -187,7 +184,7 @@ var e=`<div data-collapse="medium" data-animation="default" data-duration="400" 
           srcset="https://cdn.prod.website-files.com/6807ccc4019dbd22e881b10c/6807ccc4019dbd22e881b300_1a21dec3037c20a3ce8e6350b8574ecc_Screens_nebenan_supporter-p-500.png 500w, https://cdn.prod.website-files.com/6807ccc4019dbd22e881b10c/6807ccc4019dbd22e881b300_1a21dec3037c20a3ce8e6350b8574ecc_Screens_nebenan_supporter-p-800.png 800w, https://cdn.prod.website-files.com/6807ccc4019dbd22e881b10c/6807ccc4019dbd22e881b300_1a21dec3037c20a3ce8e6350b8574ecc_Screens_nebenan_supporter.png 872w"
           class="image-59"
         />
-        <div class="text-block-5">People lost inspiration when seeing these pages, no wonder.
+        <div class="text-block-5">Old design: People quickly abandoned this multi-step flow.
         </div>
       </div>
     </div>
@@ -198,33 +195,34 @@ var e=`<div data-collapse="medium" data-animation="default" data-duration="400" 
           </p>
           <p class="subpage-paragraph-left">Just fixing the basics and elevating the experience to industry standards would already have been a huge leap. But I wanted to make sure I was fixing the real problem.
             <br/>
-            <br/>I ran a survey segmented by new and long-time users, and by supporters and non-supporters.
+            <br/>I ran a survey segmented by new and long-time users, and by supporters and non-supporters. I also did extensive benchmarking across online donation flows, drawing on my years of experience in digital charity.
             <br/>
             <br/>The results clearly showed that people doubted our credibility. We were missing a big opportunity by not showing users the appeal of nebenan.de: our values, impact, trust elements, and payment providers. We also failed to set clear expectations for users, and to communicate background information (e.g. fund allocation, donation impact, and subscription conditions).
           </p>
-          <aside class="advocacy-callout" aria-labelledby="donation-judgement-title">
-            <h2 id="donation-judgement-title" class="advocacy-callout__title type-label">My judgement in the process
-            </h2>
-            <p class="advocacy-callout__lead">I debated and fought for additional features I truly believed in, based on my research:
-            </p>
-            <ul class="iteration-learnings__list advocacy-callout__list">
-              <li>
-                <strong>One A/B test I pitched and lost:
-                </strong> a longer, more informative page variant that showed nebenan.de values &amp; more… the test closed inconclusive, even after a re-test, so we never rolled out the variant.
-              </li>
-              <li>
-                <strong>One A/B test was a big win:
-                </strong> after six months of pushback, and me constantly presenting user demand &amp; solution, we finally implemented a one-time payment option — with a clear revenue uplift.
-              </li>
-            </ul>
-            <p class="advocacy-callout__lead advocacy-callout__lead--follow">And some other ideas I had to let go:
-            </p>
-            <ul class="iteration-learnings__list advocacy-callout__list">
-              <li>Making pause/cancel conditions visible upfront to remove hesitation and make opting in feel safer.
-              </li>
-            </ul>
-          </aside>
-          <div class="supporter-proto" data-supporter-proto>
+        </div>
+      </div>
+      <aside class="advocacy-callout advocacy-callout--full" aria-labelledby="donation-judgement-title">
+        <h2 id="donation-judgement-title" class="advocacy-callout__title type-label">My judgement in the process
+        </h2>
+        <p class="advocacy-callout__lead">I debated and fought for additional features I truly believed in, based on my research:
+        </p>
+        <ul class="iteration-learnings__list advocacy-callout__list">
+          <li>
+            <strong>One A/B test I pitched and lost:
+            </strong> a longer, more informative page variant that showed nebenan.de values &amp; more… the test closed inconclusive, even after a re-test, so we never rolled out the variant.
+          </li>
+          <li>
+            <strong>One A/B test was a big win:
+            </strong> after six months of pushback, and me constantly presenting user demand &amp; solution, we finally implemented a one-time payment option — with a clear revenue uplift.
+          </li>
+        </ul>
+        <p class="advocacy-callout__lead advocacy-callout__lead--follow">And some other ideas I had to let go:
+        </p>
+        <ul class="iteration-learnings__list advocacy-callout__list">
+          <li>Making pause/cancel conditions visible upfront to remove hesitation and make opting in feel safer.</li>
+        </ul>
+      </aside>
+      <div class="supporter-proto" data-supporter-proto>
             <div class="supporter-proto__cue" aria-hidden="true">
               <span class="supporter-proto__cue-label">click through</span>
               <svg class="supporter-proto__cue-arrow" viewBox="0 0 168 96" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -297,8 +295,6 @@ var e=`<div data-collapse="medium" data-animation="default" data-duration="400" 
             </div>
             <p class="text-block-5 supporter-proto__caption">New Donation design for nebenan.de — click through the prototype
             </p>
-          </div>
-        </div>
       </div>
     </div>
 
@@ -432,6 +428,8 @@ var e=`<div data-collapse="medium" data-animation="default" data-duration="400" 
       </h2>
       <p class="section-title section-title-mobile">Fundemental redesign
       </p>
+      <p class="subpage-paragraph-left">This release folded the old two-page flow into one compact screen: fewer distractions, a sticky donate action, and a primary CTA that stands out. I lightened decision-making with default amounts and a “most popular” anchor, built trust with visible payment providers and secure-checkout messaging, and paired warmer copy and human imagery with plainer language instead of technical labels. We also brought the page up to WCAG 2 Level AA.
+      </p>
     </div>
     <div class="cs-exp-stack" role="list">
       <article class="cs-exp-card" data-exp-accordion role="listitem">
@@ -446,11 +444,11 @@ var e=`<div data-collapse="medium" data-animation="default" data-duration="400" 
         </button>
         <div class="cs-exp-card__panel">
           <div class="cs-exp-card__body">
-            <p class="subpage-paragraph-left">The new design, one combined page, a recommended donation amount, improved UX &amp; accessibility, and clearer payment transparency, delivered a 
-              <strong>22–30% increase
-              </strong> in conversions in an A/B test. We concluded the test with a 
-              <strong>95% confidence rate
-              </strong> and rolled out the new design.
+            <p class="subpage-paragraph-left">In an A/B test, the new supporter page lifted conversions by 
+              <strong>22–30%
+              </strong>. We called the experiment at 
+              <strong>95% statistical confidence
+              </strong> and rolled the winning design out to all users.
             </p>
             <div class="ab-results-stack">
               <div class="ab-result-card" role="region" aria-label="A/B test results: checkout revamp">
@@ -597,11 +595,13 @@ var e=`<div data-collapse="medium" data-animation="default" data-duration="400" 
           </button>
           <div class="cs-exp-card__panel">
             <div class="cs-exp-card__body">
-              <p class="subpage-paragraph-left">Based on that research, my hypothesis was simple: adding more context on the same page would increase trust, and encourage more users to become supporters.
+              <p class="subpage-paragraph-left">Based on that research, my hypothesis was: adding more context on the same page would increase trust, and encourage more users to become supporters.
                 <br/>
                 <br/>
                 <strong>Test setup:
                 </strong> basic page vs. a longer page with diverse content blocks.
+                <br/>
+                <br/>One limitation that may have negatively influenced the test: we could not run it with segmented user groups, so we showed the same content to all users.
               </p>
               <div class="iteration-compare iteration-compare--test" role="group" aria-label="A/B test and results">
                 <div class="iteration-compare__col">
@@ -807,7 +807,7 @@ var e=`<div data-collapse="medium" data-animation="default" data-duration="400" 
           <li>Year to Year new supporters: <strong>+16%</strong></li>
         </ul>
       </div>
-      <aside class="advocacy-callout" aria-label="My role and impact">
+      <aside class="advocacy-callout advocacy-callout--full" aria-label="My role and impact">
         <p class="advocacy-callout__lead">My role/impact in this project was: driving the research and redesign of the whole donation experience, pre-validating my hypothesis with user interviews &amp; surveys, preparing for A/B tests, and advocating for the one-time payment implementation.
         </p>
       </aside>

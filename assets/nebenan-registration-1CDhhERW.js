@@ -58,7 +58,7 @@ var e=`<div data-collapse="medium" data-animation="default" data-duration="400" 
         <p class="subpage-title-highlight">Impact:
           <br/>
         </p>
-        <p class="subpage-paragraph-left">Cut internal team workload by <strong>30.7%</strong> (time spent manually validating new users). App ratings rose to <strong>4.4</strong> from an average of <strong>3.4</strong>. Fixed a UX flaw where users entered the wrong funnel: Android <strong>10.1% → 3.2%</strong>, iOS <strong>2.1% → 1.2%</strong>.
+        <p class="subpage-paragraph-left">Cut internal Community Management workload (time spent manually validating new users and handling blocked accounts). App ratings rose to <strong>4.4</strong> from an average of <strong>3.4</strong>. Fixed a UX flaw where users entered the wrong funnel: Android <strong>10.1% → 3.2%</strong>, iOS <strong>2.1% → 1.2%</strong>.
         </p>
       </div>
     </div>
@@ -125,12 +125,12 @@ var e=`<div data-collapse="medium" data-animation="default" data-duration="400" 
     <div class="text-wrapper iteration-section__full">
       <h2 class="highlight_body subtitle-uppercase subtitle-uppercase-mobile">Research
       </h2>
-      <p class="section-title section-title-mobile">What qualitative research actually said
+      <p class="section-title section-title-mobile">What my qualitative research showed me
         <br/>
       </p>
       <ul class="iteration-learnings__list">
-        <li><strong>51%</strong> had no idea they could hide their last name for privacy later in the product. Easy fix: make that option more accessible.</li>
-        <li>Only <strong>25%</strong> said seeing a neighbor’s full name was “very important” to them. So is keeping the full name worth the funnel risk?</li>
+        <li><strong>Awareness gap:</strong> <strong>51%</strong> of users had no idea they could hide their last name in the app and were concerned about showing their full name for privacy reasons.</li>
+        <li>Only <strong>25%</strong> said seeing a neighbor’s full name was “very important” to them. An old assumption of ours was shaken: is keeping the full name worth the funnel risk?</li>
         <li>Among verification methods, <strong>GPS location was the least trusted</strong> (yet was shown as the first option in the verification flow): In theory, using GPS as a verification method could skip the need for a manual-type address form and reduce typing errors. In practice it triggered mistrust, and people still chose to fill the address form manually.</li>
       </ul>
       <p class="iteration-section__subtitle">So what did I learn?</p>
@@ -887,12 +887,8 @@ var e=`<div data-collapse="medium" data-animation="default" data-duration="400" 
           <br/>
         </p>
         <ul class="iteration-learnings__list iteration-results__list">
-          <li>
-            <strong>112.5 hrs/month → 78 hrs/month</strong> (−30.7%)
-          </li>
-          <li>
-            Blocked-account emails: ~<strong>5,100</strong>/month (Oct ’25) → ~<strong>2,800-3,000</strong>/month (spring ’26), trending down
-          </li>
+          <li>Less time each month on manual validation of new users.</li>
+          <li>Fewer blocked-account support emails over time, still trending down as registration and verification improved.</li>
         </ul>
       </div>
       <div class="signals-row__col">

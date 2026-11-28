@@ -1,4 +1,4 @@
-import{n as e}from"./rolldown-runtime-CbXtAM7H.js";import{a as t,d as n,i as r,l as i,o as a,s as o,t as s,u as c}from"./index-DQJGtCg0.js";var l=e(n(),1),u=`<div data-collapse="medium" data-animation="default" data-duration="400" id="Projects-Branding" data-easing="ease" data-easing2="ease" role="banner" class="nav w-nav"><div class="nav__container w-container"><a href="/" class="w-nav-brand" aria-label="home"><img loading="eager" fetchpriority="high" src="https://cdn.prod.website-files.com/6807ccc4019dbd22e881b10c/680a6a827ea03a8ecb52d35e_PF_signature_bright.png" alt="" class="image-8"></a><nav role="navigation" class="nav-menu w-nav-menu"><a href="/#Work" class="nav__link-div nav__link-div--black nav__link-div--space w-inline-block"><div class="nav__link">Work</div></a><a href="/play" aria-current="page" class="nav__link-div nav__link-div--black nav__link-div--space w-inline-block w--current"><div class="nav__link">Play</div></a><a href="#Contact" class="nav__link-div nav__link-div--black nav__link-div--space w-inline-block"><div class="nav__link">Contact</div></a></nav><div class="nav__mobilebutton w-nav-button" aria-label="menu" role="button" tabindex="0"><div class="nav__mobileicon w-icon-nav-menu"></div></div></div><div class="w-nav-overlay" data-wf-ignore="" id="w-nav-overlay-0"></div></div>
+import{n as e}from"./rolldown-runtime-CbXtAM7H.js";import{a as t,d as n,i as r,l as i,o as a,s as o,t as s,u as c}from"./index-pKHMc5r0.js";var l=e(n(),1),u=`<div data-collapse="medium" data-animation="default" data-duration="400" id="Projects-Branding" data-easing="ease" data-easing2="ease" role="banner" class="nav w-nav"><div class="nav__container w-container"><a href="/" class="w-nav-brand" aria-label="home"><img loading="eager" fetchpriority="high" src="https://cdn.prod.website-files.com/6807ccc4019dbd22e881b10c/680a6a827ea03a8ecb52d35e_PF_signature_bright.png" alt="" class="image-8"></a><nav role="navigation" class="nav-menu w-nav-menu"><a href="/#Work" class="nav__link-div nav__link-div--black nav__link-div--space w-inline-block"><div class="nav__link">Work</div></a><a href="/play" aria-current="page" class="nav__link-div nav__link-div--black nav__link-div--space w-inline-block w--current"><div class="nav__link">Play</div></a><a href="#Contact" class="nav__link-div nav__link-div--black nav__link-div--space w-inline-block"><div class="nav__link">Contact</div></a></nav><div class="nav__mobilebutton w-nav-button" aria-label="menu" role="button" tabindex="0"><div class="nav__mobileicon w-icon-nav-menu"></div></div></div><div class="w-nav-overlay" data-wf-ignore="" id="w-nav-overlay-0"></div></div>
 <section class="play-page" id="Play">
   <section class="play-ai" aria-labelledby="play-ai-heading">
     <header class="play-ai__header">
@@ -150,6 +150,32 @@ import{n as e}from"./rolldown-runtime-CbXtAM7H.js";import{a as t,d as n,i as r,l
         </button>
   </div>
 </div>
+  <div class="play-pre-ai-videos" aria-label="Pre-AI motion work">
+    <div class="play-pre-ai-videos__grid">
+      <figure class="play-pre-ai-videos__item">
+        <div class="play-pre-ai-videos__embed">
+          <iframe
+            src="https://player.vimeo.com/video/1042637447?title=0&amp;byline=0&amp;portrait=0"
+            title="Pre-AI motion work on Vimeo"
+            allow="fullscreen; picture-in-picture; clipboard-write; encrypted-media"
+            allowfullscreen
+            loading="lazy"
+          ></iframe>
+        </div>
+      </figure>
+      <figure class="play-pre-ai-videos__item">
+        <div class="play-pre-ai-videos__embed">
+          <iframe
+            src="https://player.vimeo.com/video/1042638827?title=0&amp;byline=0&amp;portrait=0"
+            title="Pre-AI motion work on Vimeo"
+            allow="fullscreen; picture-in-picture; clipboard-write; encrypted-media"
+            allowfullscreen
+            loading="lazy"
+          ></iframe>
+        </div>
+      </figure>
+    </div>
+  </div>
 </section>
 <aside id="Contact" class="about-section"><h2 class="h2-center type-display">Let's collaborate.</h2><div class="about-cta"><a href="https://linkedin.com/in/petra-fölk-b6833411" target="_blank" rel="noopener noreferrer" class="btn-cta"><svg class="btn-cta__icon" width="18" height="18" viewBox="0 0 26 26" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill-rule="evenodd" clip-rule="evenodd" d="M21.2977 21.2966H17.8037V15.8274C17.8037 14.5237 17.7802 12.8468 15.9867 12.8468C14.1697 12.8468 13.8921 14.2684 13.8921 15.7345V21.2966H10.4008V10.052H13.7494V11.5888H13.7979C14.2652 10.7052 15.4041 9.77319 17.1047 9.77319C20.6445 9.77319 21.2977 12.1006 21.2977 15.1297V21.2966ZM6.46038 8.51658C5.33717 8.51658 4.43127 7.60812 4.43127 6.4889C4.43127 5.37099 5.33717 4.46252 6.46038 4.46252C7.57704 4.46252 8.48556 5.37099 8.48556 6.4889C8.48556 7.60812 7.57704 8.51658 6.46038 8.51658ZM4.7088 21.2967H8.20803V10.0521H4.7088V21.2967ZM23.0375 1.21875H2.95593C1.99766 1.21875 1.21875 1.9793 1.21875 2.91787V23.0808C1.21875 24.0194 1.99766 24.7812 2.95593 24.7812H23.0375C23.9984 24.7812 24.7812 24.0194 24.7812 23.0808V2.91787C24.7812 1.9793 23.9984 1.21875 23.0375 1.21875Z" fill="currentColor"></path></svg><span class="btn-cta__label">LinkedIn</span></a></div><div class="about-portrait"><img class="about-portrait__img" src="/assets/images/collaborate-petra.jpg" alt="Petra Fölk" loading="lazy" decoding="async" width="1024" height="777" /></div></aside>
 <div class="footer"><div class="footer__links-wrapper"><h6 class="footer__heading">Petra Fölk</h6><h6 class="paragraph-center">UX/UI designer <br>Berlin, Deutschland</h6></div></div>
