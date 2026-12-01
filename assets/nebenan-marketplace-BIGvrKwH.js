@@ -35,43 +35,28 @@ var e=`<div data-collapse="medium" data-animation="default" data-duration="400" 
   </div>
 </div>
 <div class="centered-container w-container overview-card-wrap">
-  <div class="_2-columns hero overview-card">
-    <div class="overview-card__col overview-card__col--left">
-      <div class="text-wrapper">
-        <p class="subpage-title-highlight">overview:
-          <br/>
-        </p>
-        <p class="subpage-paragraph-left">Optimizing nebenan’s Marketplace: Feed discoverability, Enhanced Product Detail Page. Introducing a Boost feature that turned neighborhood listings into a new revenue stream.
-          <br/>
-        </p>
+  <section class="overview-card overview-card--bento" aria-label="Project overview">
+    <div class="overview-bento__shell">
+      <div class="overview-bento__lead overview-bento__highlight-card">
+        <p class="overview-bento__eyebrow type-label">Overview</p>
+        <p class="overview-bento__highlight">Optimizing nebenan’s Marketplace — feed discoverability, product detail page, and Boost monetization. Introducing Boost turned neighborhood listings into a new revenue stream.</p>
       </div>
-      <div class="text-wrapper">
-        <p class="subpage-title-highlight">My role:
-          <br/>
-        </p>
-        <p class="subpage-paragraph-left">Product designer: Marketplace feed &amp; PDP redesign, monetization exploration, User testing, Boost feature MVP and iterations, research through to A/B-validated rollout.
-        </p>
-      </div>
-    </div>
-    <div class="overview-card__col overview-card__col--right">
-      <div class="text-wrapper">
-        <p class="subpage-title-highlight">Client
-          <br/>
-        </p>
-        <p class="subpage-paragraph-left">Nebenan.de, Germany’s leading neighborhood platform with more than 5 million users. The Marketplace is one of the pillars the platform is known for.
-          <br/>
-        </p>
-      </div>
-      <div class="text-wrapper">
-        <p class="subpage-title-highlight">Impact:
-          <br/>
-        </p>
-        <p class="subpage-paragraph-left">All the optimizations together lifted seller contacts by <strong>+12.3%</strong>. The monetization features have been reliably growing with zero extra marketing spend.
-          <br/>
-        </p>
+      <div class="overview-bento__tiles overview-bento__tiles--row" aria-label="Project details">
+        <article class="overview-bento__tile">
+          <h3 class="overview-bento__tile-title type-label">Client</h3>
+          <p class="overview-bento__tile-body type-body-detail">Nebenan.de, Germany’s leading neighborhood platform with more than 5 million users. The Marketplace is one of the pillars the platform is known for.</p>
+        </article>
+        <article class="overview-bento__tile">
+          <h3 class="overview-bento__tile-title type-label">My role</h3>
+          <p class="overview-bento__tile-body type-body-detail">Product designer: Marketplace feed &amp; PDP redesign, monetization exploration, User testing, Boost feature MVP and iterations, research through to A/B-validated rollout.</p>
+        </article>
+        <article class="overview-bento__tile">
+          <h3 class="overview-bento__tile-title type-label">Impact</h3>
+          <p class="overview-bento__tile-body type-body-detail">All the optimizations together lifted seller contacts by <strong>+12.3%</strong>. The monetization features have been reliably growing with zero extra marketing spend.</p>
+        </article>
       </div>
     </div>
-  </div>
+  </section>
 </div>
 
 <div class="centered-container w-container">

@@ -3310,10 +3310,6 @@ a {
   grid-area: Area-2;
 }
 
-#w-node-d823a2f2-4973-7ca7-3696-53d6324b5d74-e881b0ff, #w-node-d823a2f2-4973-7ca7-3696-53d6324b5d7d-e881b0ff, #w-node-d823a2f2-4973-7ca7-3696-53d6324b5d88-e881b0ff, #w-node-debf8fd3-b3b1-f72e-c24f-639b32e25c0e-e881b0ff, #w-node-_3711f70a-8950-28d4-c570-cb2985767ddc-e881b0ff, #w-node-_76e75347-4695-9dae-f589-97ef4a553705-e881b0ff {
-  align-self: start;
-}
-
 #w-node-_34cf7e8f-d9b3-2e6b-2e18-5a2ebd77bfbc-e881b0ff {
   align-self: center;
 }
@@ -3370,10 +3366,6 @@ a {
   place-self: center;
 }
 
-#w-node-c4400a19-d059-43b5-0690-66f29bc94e1a-e881b100, #w-node-c4400a19-d059-43b5-0690-66f29bc94e21-e881b100, #w-node-c4400a19-d059-43b5-0690-66f29bc94e27-e881b100, #w-node-c4400a19-d059-43b5-0690-66f29bc94e2d-e881b100, #w-node-c4400a19-d059-43b5-0690-66f29bc94e33-e881b100, #w-node-c4400a19-d059-43b5-0690-66f29bc94e39-e881b100 {
-  align-self: start;
-}
-
 #w-node-_8dd80669-f28b-db5b-fb65-7e0edab960c6-e881b100, #w-node-_2f4394ea-c749-d318-a4d5-6212bbd847a6-e881b100 {
   align-self: center;
 }
@@ -3398,18 +3390,6 @@ a {
   align-self: center;
 }
 
-#w-node-_001e498d-7c81-c3d3-235d-39f019ebda8b-e881b101 {
-  align-self: start;
-}
-
-#w-node-_9699b6e0-6883-493a-a1cc-503e3aa5426d-e881b101 {
-  place-self: start;
-}
-
- #w-node-_0fa2d523-56ee-d004-fe9f-a9b3b20450f4-e881b101 {
-  align-self: start;
-}
-
 #w-node-_0984360f-5900-7d1b-d41f-3ec751e3d00b-e881b101 {
   align-self: center;
 }
@@ -3431,10 +3411,6 @@ a {
 }
 
 #w-node-eea6c9af-f0be-1178-8e35-ed6ba8169ceb-e881b101 {
-  align-self: start;
-}
-
- #w-node-_02b2c154-9b26-77bb-724a-059e6afd6bc8-e881b103, #w-node-_02b2c154-9b26-77bb-724a-059e6afd6bcf-e881b103, #w-node-_02b2c154-9b26-77bb-724a-059e6afd6bd5-e881b103 {
   align-self: start;
 }
 
@@ -3462,32 +3438,16 @@ a {
   align-self: start;
 }
 
-#w-node-_001e498d-7c81-c3d3-235d-39f019ebda8b-e881b104, #w-node-_9699b6e0-6883-493a-a1cc-503e3aa5426d-e881b104 {
-  place-self: start;
-}
-
-#w-node-_0fa2d523-56ee-d004-fe9f-a9b3b20450f4-e881b104 {
-  place-self: start;
-}
-
 #w-node-_05a6c2ac-6584-9b63-a08f-a0094cb40e23-e881b104 {
   align-self: center;
 }
 
-#w-node-_05a6c2ac-6584-9b63-a08f-a0094cb40e2a-e881b104, #w-node-_478b324e-9c52-f808-109e-efb866e37b57-e881b105, #w-node-_478b324e-9c52-f808-109e-efb866e37b5e-e881b105, #w-node-_478b324e-9c52-f808-109e-efb866e37b64-e881b105, #w-node-_478b324e-9c52-f808-109e-efb866e37b6c-e881b105 {
+#w-node-_05a6c2ac-6584-9b63-a08f-a0094cb40e2a-e881b104 {
   align-self: start;
 }
 
 #w-node-c9717bb5-3eda-1745-1d11-ae782965b488-e881b105 {
   align-self: center;
-}
-
-#w-node-_9699b6e0-6883-493a-a1cc-503e3aa5426d-cb4e22dd {
-  place-self: start;
-}
-
-#w-node-_0fa2d523-56ee-d004-fe9f-a9b3b20450f4-cb4e22dd {
-  align-self: start;
 }
 
 #w-node-a2454c70-411b-4f7a-7aaf-bb2899ee909a-cb4e22dd {
